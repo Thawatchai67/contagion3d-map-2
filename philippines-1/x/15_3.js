@@ -1,0 +1,1 @@
+C3D_EXTRA("15_3",{"nm":[["Sovereignty monument of West Reef East Island"],["Chùa Đá Tây A"],["Sovereignty Monument"],["Truong Sa Dong Pagoda"],["Sovereign Monument of Huayng Island, Sansha, Hainan, PRC"]],"b":{"22":{"p":"Q0iXPupq20e12Jd10Q0Ke10e12Jd10"},"23":{"p":"Q4WmY1m-w20e162Z10Q41a10e162Z10"},"38":{"d":"86k_v1mYo20QFg1SFf186000QFg1SFf1"},"54":{"p":"Q8k_m2amq20"}}});

@@ -1,0 +1,1 @@
+C3D_EXTRA("-25_38",{"nm":[["Қорағаты"]],"b":{"48":{"r":"0Iikr2wj3no1fStIjA_TxGX7l5Z6n6hKjNXDtEj3z30GZr4vj3g7g8oDgFgGwIu5a6Y7m5-TyGcb2sc1"},"56":{"r":"08WrX3qeAdx7ti4bu1nVbp2lk10ApcC_w6WY2-a1mHs9mq1oTq-7ok428qcCex6jX1rIb1Nt1b124ba1tKl2b124z2j1l2p126d2Vg2e1k4m22Iq8sHe2v3Uf26T3TDj1Tr1DHr1f124a3T8Z624I59j526a1d5X2p3RZ128r6_7Y2W1aUwGk2o1","p":"M0s_W3oy90"}}});

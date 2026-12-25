@@ -1,0 +1,1 @@
+C3D_EXTRA("-42_39",{"nm":[["Kazk-UZB Border"],["Оазис"]],"b":{"55":{"r":"04ikr2iZz2jw7qn40400jw7qn4"},"63":{"r":"0EWrX3i_r2r6y3xBW7fc2cf1_MaDzw3ee2vx4ow208jt2Wp1aa2xd1g2f1c1F04w2r1f1Y104eX1ZJY1R0Eip1bUr6y3xBW7fc2cf1_MaDzw3ee2vx4ow208jt2Wp1aa2xd1g2f1c1F04Ya1vKY1R","n":"00ymX3Yjt2s8sC0000s8sC","p":"M2a-_2WWt20M2000"}}});

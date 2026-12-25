@@ -1,0 +1,1 @@
+C3D_EXTRA("-31_44",{"nm":[["Akzhar coloured hills viewpoint"],["Akzhar"]],"b":{"6":{"d":"6AgnBY-h20J9UZ1Js1Z1Lr1J9T"},"9":{"p":"Q0wlNcxM0Q2g4fG0"},"14":{"d":"66u_Eqfl207X1k19X1j1"},"15":{"d":"66YdLqox20r13e2r11d2"}}});

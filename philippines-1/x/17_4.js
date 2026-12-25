@@ -1,0 +1,1 @@
+C3D_EXTRA("17_4",{"nm":[["Trường Tiểu học xã Sinh Tồn"],["Sovereignty Monument"],["Chùa Sinh Tồn"],["Cột mốc chủ quyền đảo Sinh Tồn Đông"],["Chùa Sinh Tồn Đông"]],"b":{"23":{"p":"40mfW1eis20Q2j3o20e14Y2l10"},"39":{"p":"Q6yYt1cau20e18h1K0"}}});

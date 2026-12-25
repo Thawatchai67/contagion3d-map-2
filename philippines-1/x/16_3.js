@@ -1,0 +1,1 @@
+C3D_EXTRA("16_3",{"nm":[["Bia chủ quyền Phan Vinh B"],["Sovereignty monument of Phan Vinh Island"],["Chùa Vinh Phúc"]],"b":{"47":{"d":"86ew_1arz20U0e1U1d186B90BLY1BNX1862O0DQc1BQb1","p":"Q0gy_1uqz20Q2cg5yo10e14NL0"}}});

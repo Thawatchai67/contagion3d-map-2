@@ -1,0 +1,1 @@
+C3D_EXTRA("-25_39",{"nm":[["улица Амангельды"]],"b":{"12":{"d":"66qmEout100e1s10e1r1"},"19":{"d":"66q-Z1grh10GSg1ESf1"},"20":{"d":"66gvPg-r107Ug17Uf1"},"50":{"d":"66-Xk2ydR0MW1q1OUp1"},"58":{"d":"46ck-2ayQ0X1Nu1Z1Lt186bz1c50SY1w1SW1v186vz1p90AX1m1AX1l186Z1gw203PY13PX1","n":"60yzw2mzRcAoA60y8_1cAcJ60Wf1l8mAsv260sr1vAWAsv2"}}});

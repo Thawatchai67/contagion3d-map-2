@@ -1,0 +1,1 @@
+C3D_EXTRA("-30_40",{"nm":[["Қызылорда - Жезқазған"]],"b":{"5":{"n":"20W1mnZ2W5q_220oBmg1-4q_220aNWr2-4q_220qBmg1-4q_2"},"6":{"n":"20--1ebg2m4q_220oJYf1m4q_220oIef1y4q_220sCgg1y4q_220sCig1y4q_220sCgg1y4q_220sCig1y4q_220qCgg1y4q_2"},"7":{"n":"20cW6m_r2c4q_220YOwd1c4q_220WOyd1c4q_220y4kv8g7az220uIxd1m6az220oNhZ5c4az220W6sn2m6az220WAhf1m5az2"}}});
