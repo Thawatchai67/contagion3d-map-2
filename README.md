@@ -4,4 +4,4 @@
 
 © OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright (Geofabrik extracts)
 
-central-zone, kanto-2, kazakhstan, kyushu, nepal-1, nepal-2, philippines-1, southern-zone-2, tianjin, tohoku, vietnam
+central-zone, guangdong, kanto-2, kazakhstan, kyushu, nepal-1, nepal-2, philippines-1, philippines-3, southern-zone-2, tianjin, tohoku, vietnam
